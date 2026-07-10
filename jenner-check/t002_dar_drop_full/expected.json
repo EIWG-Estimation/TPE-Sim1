@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-10T21:33:18.781387Z",
+  "_captured_run_id": "r_251dd16131ec4557829c9166c999db9a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MIXED data=ds_long",
+    "NOTE: ODS OUTPUT: LSMeans written to 'lsm'.",
+    "NOTE: PROC PRINT completed: 6 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

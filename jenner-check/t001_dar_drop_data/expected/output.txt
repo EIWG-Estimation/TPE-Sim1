@@ -1,0 +1,19 @@
+Obs  rdrate  sim_run  subjid  groupn  disctime  withtime  patmaxn      patmax  issues
+-----  ------  -------  ------  ------  --------  --------  -------  ----------  ------
+    1       1        1       1       0         4         5        2  2 Patterns  11110
+    2       1        1       2       0         5         5        2  2 Patterns  11110
+    3       1        1       3       0         2         3        2  2 Patterns  11110
+    4       1        1       4       0         3         4        2  2 Patterns  11110
+    5       1        1       5       0         4         5        2  2 Patterns  11110
+    6       1        1       6       0         5         5        2  2 Patterns  11110
+    7       1        1       1       1         5         5        2  2 Patterns  11110
+    8       1        1       2       1         2         3        2  2 Patterns  11110
+
+... 12 more observations (showing 8 of 20)
+
+                                                   The FREQ Procedure
+
+patmax        Frequency    Percent
+-----------------------------------
+1 Pattern             8     40.00
+2 Patterns           12     60.00

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dar_drop_data",
+  "source_file": "main/code/dar_drop_data.sas",
+  "source_blob_sha": "d94bb4bf2b9a35ad2557e0739c98f3fb2acf0960",
+  "source_commit": "ad8e20e4fae1d57cec4ebb27a39fa695bbccc02a",
+  "notes": "DATA-step array pattern-coding and PROC SQL identifiability logic from dar_drop_data.sas, run against a small inline mock of the external base sim-data libname."
+}

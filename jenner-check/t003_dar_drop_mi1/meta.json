@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_dar_drop_mi1",
+  "source_file": "main/code/dar_drop_mi1_part1.sas",
+  "source_blob_sha": "ac5a0bbba2af8d1e99c57a3e271675e03781e3fc",
+  "source_commit": "ad8e20e4fae1d57cec4ebb27a39fa695bbccc02a",
+  "notes": "PROC MI monotone-regression multiple imputation model from dar_drop_mi1_part1.sas (nimpute reduced), run against a small mock of the wide _data dataset."
+}

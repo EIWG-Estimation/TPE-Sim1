@@ -1,0 +1,114 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library DATA uses 1 concatenated paths.
+NOTE: DATA data.dar_drop_data
+
+
+NOTE: Wrote data.dar_drop_data (48 rows, 61 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library RESULTS uses 1 concatenated paths.
+NOTE: DATA ds_wide
+
+
+NOTE: Read 48 rows from data.dar_drop_data.
+NOTE: Wrote ds_wide (48 rows, 61 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ds_long
+
+
+NOTE: Read 20 rows from ds_wide.
+NOTE: Wrote ds_long (100 rows, 35 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is OFF.
+NOTE: PROC MIXED data=ds_long
+
+NOTE: PROC MIXED data=_mixed_by_temp_1_1
+
+NOTE: PROC MIXED: using Python wrapper (mixed_renderer.py).
+NOTE: PROC MIXED results written to: ./ods_output/mixed_results.spec.json
+NOTE: Formula: change_full ~ C(groupn):C(visitn) + baseline_var:C(visitn) - 1
+NOTE: Group variable: None
+NOTE: Estimation method: REML (reml=True)
+NOTE: Repeated covariance structure: TYPE=UN
+NOTE: Using GEE for covariance structure: UN
+NOTE: Direct REML for UN: converged=True, nll=10000000000.0000
+NOTE: Direct REML for UN failed: operands could not be broadcast together with shapes (5,5) (10,10) 
+NOTE: Traceback (most recent call last):
+NOTE:   File "/jenner-mem/renderers/python/mixed.py", line 4380, in render_mixed
+NOTE: ValueError: operands could not be broadcast together with shapes (5,5) (10,10) 
+NOTE: <jenner-runtime>: UserWarning: At least one covariance matrix was not PSD and required projection.
+NOTE:   warnings.warn(msg)
+NOTE: <jenner-runtime>: RuntimeWarning: invalid value encountered in sqrt
+NOTE:   sd = np.sqrt(np.diag(cov))
+NOTE: <jenner-runtime>: RuntimeWarning: invalid value encountered in divide
+NOTE:   cov /= np.outer(sd, sd)
+NOTE: GEE fitting failed (array must not contain infs or NaNs), falling back to MixedLM
+NOTE: 
+NOTE: Mixed Linear Model Results:
+NOTE:                Mixed Linear Model Regression Results
+NOTE: ====================================================================
+NOTE: Model:                 MixedLM    Dependent Variable:    change_full
+NOTE: No. Observations:      100        Method:                REML       
+NOTE: No. Groups:            12         Scale:                 0.7195     
+NOTE: Min. group size:       5          Log-Likelihood:        -125.0660  
+NOTE: Max. group size:       10         Converged:             Yes        
+NOTE: Mean group size:       8.3                                          
+NOTE: --------------------------------------------------------------------
+NOTE:                           Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+NOTE: --------------------------------------------------------------------
+NOTE: C(groupn)[0]:C(visitn)[1] -0.129    1.153 -0.112 0.911 -2.388  2.130
+NOTE: C(groupn)[1]:C(visitn)[1]  1.000    1.124  0.889 0.374 -1.204  3.203
+NOTE: C(groupn)[0]:C(visitn)[2]  1.240    1.153  1.076 0.282 -1.019  3.499
+NOTE: C(groupn)[1]:C(visitn)[2]  2.797    1.124  2.488 0.013  0.593  5.000
+NOTE: C(groupn)[0]:C(visitn)[3]  2.099    1.153  1.821 0.069 -0.160  4.358
+NOTE: C(groupn)[1]:C(visitn)[3]  2.431    1.124  2.162 0.031  0.227  4.634
+NOTE: C(groupn)[0]:C(visitn)[4]  2.166    1.153  1.879 0.060 -0.093  4.426
+NOTE: C(groupn)[1]:C(visitn)[4]  2.997    1.124  2.666 0.008  0.793  5.200
+NOTE: C(groupn)[0]:C(visitn)[5]  2.190    1.153  1.900 0.057 -0.069  4.450
+NOTE: C(groupn)[1]:C(visitn)[5]  2.232    1.124  1.986 0.047  0.029  4.436
+NOTE: baseline_var:C(visitn)[1]  0.071    0.209  0.341 0.733 -0.339  0.482
+NOTE: baseline_var:C(visitn)[2] -0.209    0.209 -1.000 0.317 -0.619  0.201
+NOTE: baseline_var:C(visitn)[3] -0.154    0.209 -0.735 0.462 -0.564  0.256
+NOTE: baseline_var:C(visitn)[4] -0.109    0.209 -0.520 0.603 -0.519  0.301
+NOTE: baseline_var:C(visitn)[5]  0.027    0.209  0.130 0.897 -0.383  0.437
+NOTE: Group Var                  0.000    0.076                           
+NOTE: ====================================================================
+NOTE: 
+NOTE: Results written to: ./ods_output/mixed_results.json
+NOTE: ODS OUTPUT: LSMeans written to 'lsm'.
+NOTE: ODS OUTPUT: Diffs written to 'dif'.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: DATA results.dar_drop_full_lsm
+
+
+NOTE: Read 10 rows from lsm.
+NOTE: Wrote results.dar_drop_full_lsm (10 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_full_dif
+
+
+NOTE: Read 45 rows from dif.
+NOTE: Wrote results.dar_drop_full_dif (45 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting DS_WIDE (memtype=DATA).
+NOTE: Deleting DS_LONG (memtype=DATA).
+NOTE: Deleting LSM (memtype=DATA).
+NOTE: Deleting DIF (memtype=DATA).
+NOTE: 4 dataset(s) deleted.
+NOTE: PROC PRINT data=results.dar_drop_full_lsm
+
+NOTE: PROC PRINT completed: 6 observations printed, 6 variables
+NOTE: PROC PRINT data=results.dar_drop_full_dif
+
+NOTE: PROC PRINT completed: 4 observations printed, 7 variables

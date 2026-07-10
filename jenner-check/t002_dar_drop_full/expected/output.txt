@@ -1,0 +1,19 @@
+Obs  rdrate  sim_run  groupn  visitn  lsm_policy_est  lsm_policy_se
+-----  ------  -------  ------  ------  --------------  -------------
+    1       .        .       .       .          0.2545         0.2449
+    2       .        .       .       .          0.1141         0.2449
+    3       .        .       .       .          1.2712         0.2449
+    4       .        .       .       .          1.5808         0.2449
+    5       .        .       .       .          2.3367         0.2449
+    6       .        .       .       .          1.3684         0.2999
+
+... 4 more observations (showing 6 of 10)
+
+  Obs  rdrate  sim_run  groupn  _groupn  visitn  dif_policy_est  dif_policy_se
+-----  ------  -------  ------  -------  ------  --------------  -------------
+    1       .        .       .        .       .               0         1.1996
+    2       .        .       .        .       .               0         1.1996
+    3       .        .       .        .       .               0         1.1996
+    4       .        .       .        .       .               0         1.1996
+
+... 41 more observations (showing 4 of 45)
