@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-10T21:33:21.583568Z",
+  "_captured_run_id": "r_274083f1fa6b43d1a2a08043464afa47",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset mi1 created with 240 observations.",
+    "NOTE: PROC MI completed.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

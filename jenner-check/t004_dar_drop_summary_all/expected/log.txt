@@ -1,0 +1,472 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library RESULTS uses 1 concatenated paths.
+NOTE: DATA results.dar_drop_full_lsm
+
+
+NOTE: Wrote results.dar_drop_full_lsm (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_full_dif
+
+
+NOTE: Wrote results.dar_drop_full_dif (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm1_lsm_part1
+
+
+NOTE: Wrote results.dar_drop_mmrm1_lsm_part1 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm1_lsm_part2
+
+
+NOTE: Wrote results.dar_drop_mmrm1_lsm_part2 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm2_lsm_part1
+
+
+NOTE: Wrote results.dar_drop_mmrm2_lsm_part1 (4 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm2_lsm_part2
+
+
+NOTE: Wrote results.dar_drop_mmrm2_lsm_part2 (4 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm3_lsm_part1
+
+
+NOTE: Wrote results.dar_drop_mmrm3_lsm_part1 (4 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm3_lsm_part2
+
+
+NOTE: Wrote results.dar_drop_mmrm3_lsm_part2 (4 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi1_lsm_part1
+
+
+NOTE: Wrote results.dar_drop_mi1_lsm_part1 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi1_lsm_part2
+
+
+NOTE: Wrote results.dar_drop_mi1_lsm_part2 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi2_lsm_part1
+
+
+NOTE: Wrote results.dar_drop_mi2_lsm_part1 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi2_lsm_part2
+
+
+NOTE: Wrote results.dar_drop_mi2_lsm_part2 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi3_lsm_part1
+
+
+NOTE: Wrote results.dar_drop_mi3_lsm_part1 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi3_lsm_part2
+
+
+NOTE: Wrote results.dar_drop_mi3_lsm_part2 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_cir_lsm_part1
+
+
+NOTE: Wrote results.dar_drop_cir_lsm_part1 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_cir_lsm_part2
+
+
+NOTE: Wrote results.dar_drop_cir_lsm_part2 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_cr_lsm_part1
+
+
+NOTE: Wrote results.dar_drop_cr_lsm_part1 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_cr_lsm_part2
+
+
+NOTE: Wrote results.dar_drop_cr_lsm_part2 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_jtr_lsm_part1
+
+
+NOTE: Wrote results.dar_drop_jtr_lsm_part1 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_jtr_lsm_part2
+
+
+NOTE: Wrote results.dar_drop_jtr_lsm_part2 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm1_dif_part1
+
+
+NOTE: Wrote results.dar_drop_mmrm1_dif_part1 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm1_dif_part2
+
+
+NOTE: Wrote results.dar_drop_mmrm1_dif_part2 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm2_dif_part1
+
+
+NOTE: Wrote results.dar_drop_mmrm2_dif_part1 (2 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm2_dif_part2
+
+
+NOTE: Wrote results.dar_drop_mmrm2_dif_part2 (2 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm3_dif_part1
+
+
+NOTE: Wrote results.dar_drop_mmrm3_dif_part1 (2 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mmrm3_dif_part2
+
+
+NOTE: Wrote results.dar_drop_mmrm3_dif_part2 (2 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi1_dif_part1
+
+
+NOTE: Wrote results.dar_drop_mi1_dif_part1 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi1_dif_part2
+
+
+NOTE: Wrote results.dar_drop_mi1_dif_part2 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi2_dif_part1
+
+
+NOTE: Wrote results.dar_drop_mi2_dif_part1 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi2_dif_part2
+
+
+NOTE: Wrote results.dar_drop_mi2_dif_part2 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi3_dif_part1
+
+
+NOTE: Wrote results.dar_drop_mi3_dif_part1 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_mi3_dif_part2
+
+
+NOTE: Wrote results.dar_drop_mi3_dif_part2 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_cir_dif_part1
+
+
+NOTE: Wrote results.dar_drop_cir_dif_part1 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_cir_dif_part2
+
+
+NOTE: Wrote results.dar_drop_cir_dif_part2 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_cr_dif_part1
+
+
+NOTE: Wrote results.dar_drop_cr_dif_part1 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_cr_dif_part2
+
+
+NOTE: Wrote results.dar_drop_cr_dif_part2 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_jtr_dif_part1
+
+
+NOTE: Wrote results.dar_drop_jtr_dif_part1 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_jtr_dif_part2
+
+
+NOTE: Wrote results.dar_drop_jtr_dif_part2 (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_true_lsm
+
+
+NOTE: Wrote results.dar_drop_true_lsm (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_true_dif
+
+
+NOTE: Wrote results.dar_drop_true_dif (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lsm_true
+
+
+NOTE: Read 4 rows from results.dar_drop_true_lsm.
+NOTE: Wrote lsm_true (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lsm_all
+
+
+NOTE: Read 4 rows from results.dar_drop_full_lsm.
+NOTE: Read 8 rows from results.dar_drop_mmrm1_lsm_part1.
+NOTE: Read 12 rows from results.dar_drop_mmrm1_lsm_part2.
+NOTE: Read 16 rows from results.dar_drop_mmrm2_lsm_part1.
+NOTE: Read 20 rows from results.dar_drop_mmrm2_lsm_part2.
+NOTE: Read 24 rows from results.dar_drop_mmrm3_lsm_part1.
+NOTE: Read 28 rows from results.dar_drop_mmrm3_lsm_part2.
+NOTE: Read 32 rows from results.dar_drop_mi1_lsm_part1.
+NOTE: Read 36 rows from results.dar_drop_mi1_lsm_part2.
+NOTE: Read 40 rows from results.dar_drop_mi2_lsm_part1.
+NOTE: Read 44 rows from results.dar_drop_mi2_lsm_part2.
+NOTE: Read 48 rows from results.dar_drop_mi3_lsm_part1.
+NOTE: Read 52 rows from results.dar_drop_mi3_lsm_part2.
+NOTE: Read 56 rows from results.dar_drop_cir_lsm_part1.
+NOTE: Read 60 rows from results.dar_drop_cir_lsm_part2.
+NOTE: Read 64 rows from results.dar_drop_cr_lsm_part1.
+NOTE: Read 68 rows from results.dar_drop_cr_lsm_part2.
+NOTE: Read 72 rows from results.dar_drop_jtr_lsm_part1.
+NOTE: Read 76 rows from results.dar_drop_jtr_lsm_part2.
+NOTE: Wrote lsm_all (76 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dif_true
+
+
+NOTE: Read 2 rows from results.dar_drop_true_dif.
+NOTE: Wrote dif_true (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dif_all
+
+
+NOTE: Read 2 rows from results.dar_drop_full_dif.
+NOTE: Read 4 rows from results.dar_drop_mmrm1_dif_part1.
+NOTE: Read 6 rows from results.dar_drop_mmrm1_dif_part2.
+NOTE: Read 8 rows from results.dar_drop_mmrm2_dif_part1.
+NOTE: Read 10 rows from results.dar_drop_mmrm2_dif_part2.
+NOTE: Read 12 rows from results.dar_drop_mmrm3_dif_part1.
+NOTE: Read 14 rows from results.dar_drop_mmrm3_dif_part2.
+NOTE: Read 16 rows from results.dar_drop_mi1_dif_part1.
+NOTE: Read 18 rows from results.dar_drop_mi1_dif_part2.
+NOTE: Read 20 rows from results.dar_drop_mi2_dif_part1.
+NOTE: Read 22 rows from results.dar_drop_mi2_dif_part2.
+NOTE: Read 24 rows from results.dar_drop_mi3_dif_part1.
+NOTE: Read 26 rows from results.dar_drop_mi3_dif_part2.
+NOTE: Read 28 rows from results.dar_drop_cir_dif_part1.
+NOTE: Read 30 rows from results.dar_drop_cir_dif_part2.
+NOTE: Read 32 rows from results.dar_drop_cr_dif_part1.
+NOTE: Read 34 rows from results.dar_drop_cr_dif_part2.
+NOTE: Read 36 rows from results.dar_drop_jtr_dif_part1.
+NOTE: Read 38 rows from results.dar_drop_jtr_dif_part2.
+NOTE: Wrote dif_all (38 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=lsm_all
+
+NOTE: Read 76 rows from lsm_all.
+NOTE: Wrote lsm_all (76 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA lsm_metrics
+
+NOTE: Stream 1 processed 76 rows, max BY-group size: 19 (O(1) memory verified)
+NOTE: Stream 2 processed 4 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote lsm_metrics (76 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=lsm_metrics
+
+NOTE: Read 76 rows from lsm_metrics.
+NOTE: Wrote lsm_metrics (76 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=dif_all
+
+NOTE: Read 38 rows from dif_all.
+NOTE: Wrote dif_all (38 rows, 17 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA dif_metrics
+
+NOTE: Stream 1 processed 38 rows, max BY-group size: 19 (O(1) memory verified)
+NOTE: Stream 2 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote dif_metrics (38 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=dif_all
+
+NOTE: Read 38 rows from dif_all.
+NOTE: Wrote dif_all (38 rows, 17 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset lsm_summary1 has 40 observations and 21 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset lsm_summary2 has 8 observations and 17 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset lsm_summary3 has 40 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset lsm_summary4 has 8 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA lsm_summary
+
+NOTE: Stream 1 processed 40 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 8 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 3 processed 40 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 4 processed 8 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote lsm_summary (40 rows, 40 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset dif_summary1 has 20 observations and 28 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset dif_summary2 has 4 observations and 24 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset dif_summary3 has 20 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset dif_summary4 has 4 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA dif_summary
+
+NOTE: Stream 1 processed 20 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 4 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 3 processed 20 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 4 processed 4 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote dif_summary (20 rows, 55 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_summary_lsm_all
+
+
+NOTE: Read 40 rows from lsm_summary.
+NOTE: Wrote results.dar_drop_summary_lsm_all (40 rows, 40 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results.dar_drop_summary_dif_all
+
+
+NOTE: Read 20 rows from dif_summary.
+NOTE: Wrote results.dar_drop_summary_dif_all (20 rows, 55 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting LSM_METRICS (memtype=DATA).
+NOTE: Deleting LSM_SUMMARY4 (memtype=DATA).
+NOTE: Deleting LSM_SUMMARY2 (memtype=DATA).
+NOTE: Deleting LSM_SUMMARY3 (memtype=DATA).
+NOTE: Deleting LSM_SUMMARY (memtype=DATA).
+NOTE: Deleting LSM_ALL (memtype=DATA).
+NOTE: Deleting LSM_TRUE (memtype=DATA).
+NOTE: Deleting LSM_SUMMARY1 (memtype=DATA).
+NOTE: Deleting DIF_SUMMARY1 (memtype=DATA).
+NOTE: Deleting DIF_SUMMARY (memtype=DATA).
+NOTE: Deleting DIF_TRUE (memtype=DATA).
+NOTE: Deleting DIF_METRICS (memtype=DATA).
+NOTE: Deleting DIF_SUMMARY4 (memtype=DATA).
+NOTE: Deleting DIF_SUMMARY2 (memtype=DATA).
+NOTE: Deleting DIF_SUMMARY3 (memtype=DATA).
+NOTE: Deleting DIF_ALL (memtype=DATA).
+NOTE: 16 dataset(s) deleted.
+NOTE: PROC PRINT data=results.dar_drop_summary_dif_all
+
+NOTE: PROC PRINT completed: 12 observations printed, 6 variables

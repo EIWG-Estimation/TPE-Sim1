@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_dar_drop_full",
+  "source_file": "main/code/dar_drop_full.sas",
+  "source_blob_sha": "7244cb37752f7170bd11d50ecf7014a98fcd3436",
+  "source_commit": "ad8e20e4fae1d57cec4ebb27a39fa695bbccc02a",
+  "notes": "PROC MIXED MMRM (unstructured repeated, LSMEANS with diffs) from dar_drop_full.sas, run against a small mock of the wide _data dataset."
+}

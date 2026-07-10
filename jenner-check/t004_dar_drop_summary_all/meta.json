@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_dar_drop_summary_all",
+  "source_file": "main/code/dar_drop_summary_all.sas",
+  "source_blob_sha": "7e360a78c3d28105c0900ad8a274870677ac1138",
+  "source_commit": "ad8e20e4fae1d57cec4ebb27a39fa695bbccc02a",
+  "notes": "PROC MEANS bias/coverage/RMSE summarisation and true-value merge from dar_drop_summary_all.sas, run against synthesised per-method result datasets."
+}

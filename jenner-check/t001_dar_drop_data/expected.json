@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-10T21:33:10.165712Z",
+  "_captured_run_id": "r_11e1bf7189054ce581efceb370f7cb13",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote data.dar_drop_data (20 rows, 61 columns).",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC PRINT completed: 8 observations printed, 9 variables",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
